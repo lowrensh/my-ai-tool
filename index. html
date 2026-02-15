@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Viral Title Generator 🚀</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #eef2f3; text-align: center; padding: 20px; }
+        .container { background: white; max-width: 500px; margin: auto; padding: 30px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; font-size: 24px; }
+        input { width: 90%; padding: 12px; margin: 15px 0; border: 2px solid #ddd; border-radius: 10px; font-size: 16px; }
+        button { background: #ff4757; color: white; border: none; padding: 12px 25px; border-radius: 10px; cursor: pointer; font-size: 18px; font-weight: bold; transition: 0.3s; }
+        button:hover { background: #ff6b81; transform: scale(1.05); }
+        #result { margin-top: 25px; padding: 15px; background: #f1f2f6; border-left: 5px solid #ff4757; text-align: left; border-radius: 8px; display: none; }
+        .footer { margin-top: 30px; font-size: 12px; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>AI YouTube Title Generator 🎥</h1>
+    <p>अपना टॉपिक लिखें और AI से वायरल टाइटल पाएं!</p>
+    
+    <input type="text" id="topic" placeholder="जैसे: How to earn money online">
+    <button onclick="generateTitle()">AI से पूछें ✨</button>
+
+    <div id="result">
+        <strong>AI के सुझाव:</strong>
+        <p id="titleOutput"></p>
+    </div>
+
+    <div class="footer">
+        बनाया गया है: आपके द्वारा (Mobile AI Dev) | 💰 Earn in USD
+    </div>
+</div>
+
+<script>
+    function generateTitle() {
+        let topic = document.getElementById('topic').value;
+        let output = document.getElementById('titleOutput');
+        let resultDiv = document.getElementById('result');
+
+        if(topic.trim() === "") {
+            alert("कृपया कोई टॉपिक लिखें!");
+            return;
+        }
+
+        // यहाँ हम AI की तरह टाइटल बना रहे हैं
+        let suggestions = [
+            "🔥 " + topic + ": 2026 का सबसे आसान तरीका!",
+            "😱 सावधान! " + topic + " करने से पहले यह देख लें।",
+            "🚀 सिर्फ 5 मिनट में " + topic + " (100% Working)",
+            "💎 " + topic + " से अमीर कैसे बनें? पूरी जानकारी।"
+        ];
+
+        let finalHTML = "<ul>";
+        suggestions.forEach(t => {
+            finalHTML += "<li>" + t + "</li>";
+        });
+        finalHTML += "</ul>";
+
+        output.innerHTML = finalHTML;
+        resultDiv.style.display = "block";
+    }
+</script>
+
+</body>
+</html>
